@@ -1,0 +1,79 @@
+"Tissue","Cell types","Sex","Nora virus","Drosophila A virus"
+"head","Poxn neuron","Female",72.4141560749714,504.585449825776
+"head","Poxn neuron","Male",41.8188361165298,120.826755078659
+"head","T neuron T2","Female",156.671154199929,510.418229889736
+"head","T neuron T2","Male",50.5323018022831,204.231338544743
+"head","T neuron T2a","Female",85.4818329113635,429.277796962032
+"head","T neuron T2a","Male",54.9047148525209,219.339158474578
+"head","T neuron T4/T5a-b","Female",172.526825544677,824.913194199165
+"head","T neuron T4/T5a-b","Male",71.5629610818186,216.965251939893
+"head","adult brain perineurial glial cell","Female",168.629856780498,782.043112610177
+"head","adult brain perineurial glial cell","Male",68.9383188249211,422.220897434479
+"head","adult fat body","Female",654.329616039034,3490.61476126266
+"head","adult fat body","Male",251.119238563172,1505.02067759297
+"head","adult lamina epithelial/marginal glial cell","Female",98.5231201167212,609.777021151986
+"head","adult lamina epithelial/marginal glial cell","Male",137.4337047823,218.802811427752
+"head","adult optic chiasma glial cell","Female",113.063997649478,494.86132633833
+"head","adult optic chiasma glial cell","Male",28.5790828117293,184.211801179715
+"head","adult reticular neuropil associated glial cell","Female",216.585311173469,824.876933140316
+"head","adult reticular neuropil associated glial cell","Male",53.5578225893893,225.608897613456
+"head","auditory sensory neuron","Female",99.0388380569578,396.947072439787
+"head","auditory sensory neuron","Male",50.3908412379183,378.748354153719
+"head","centrifugal neuron C2","Female",100.679468461181,697.999538899185
+"head","centrifugal neuron C2","Male",45.48675027703,240.447406313567
+"head","centrifugal neuron C3","Female",114.061029987693,624.104903388453
+"head","centrifugal neuron C3","Male",33.9577476871915,215.15734911026
+"head","columnar neuron T1","Female",129.225856628385,439.457870061619
+"head","columnar neuron T1","Male",22.2137307208142,139.113002144253
+"head","cone cell","Female",199.05648800869,924.681237547248
+"head","cone cell","Male",54.4505213911001,340.386026143424
+"head","distal medullary amacrine neuron Dm8","Female",112.218208190225,516.394325298087
+"head","distal medullary amacrine neuron Dm8","Male",51.432171892195,178.770820135349
+"head","dopaminergic PAM neuron","Female",91.7396549283754,427.177086708051
+"head","dopaminergic PAM neuron","Male",34.9899984222006,177.10528914446
+"head","ensheathing glial cell","Female",147.296812828374,651.448675158286
+"head","ensheathing glial cell","Male",44.9194593514511,194.224075377272
+"head","epithelial cell","Female",226.938324435009,1471.72365832374
+"head","epithelial cell","Male",83.2605289439401,446.497920276676
+"head","gamma Kenyon cell","Female",114.218751570704,532.353282115067
+"head","gamma Kenyon cell","Male",39.7132803209083,160.620112718331
+"head","hemocyte","Female",160.755435999217,673.411074815447
+"head","hemocyte","Male",35.0943611717481,134.665546539966
+"head","lamina intrinsic amacrine neuron Lai","Female",51.6932229150626,417.635049224496
+"head","lamina intrinsic amacrine neuron Lai","Male",48.1871821543829,100.821633452996
+"head","lamina monopolar neuron L2","Female",91.7576322734008,421.079557001208
+"head","lamina monopolar neuron L2","Male",20.7081531222589,127.577558892165
+"head","lamina monopolar neuron L3","Female",250.73242499934,531.06548231193
+"head","lamina monopolar neuron L3","Male",49.1419791351648,147.64891539236
+"head","lamina monopolar neuron L4","Female",150.017102460482,532.996905238273
+"head","lamina monopolar neuron L4","Male",45.5962926612378,204.551858546383
+"head","lamina monopolar neuron L5","Female",235.694150927193,1134.49593748541
+"head","lamina monopolar neuron L5","Male",51.3131519653309,851.180681139447
+"head","medullary intrinsic neuron Mi1","Female",99.3728676613375,403.904255767842
+"head","medullary intrinsic neuron Mi1","Male",33.2575527390299,278.042262789345
+"head","medullary intrinsic neuron Mi15","Female",146.512789397868,630.957146166778
+"head","medullary intrinsic neuron Mi15","Male",58.5230150057384,289.287638217644
+"head","medullary intrinsic neuron Mi4","Female",144.163397132871,628.233188958743
+"head","medullary intrinsic neuron Mi4","Male",42.4475795772329,208.28162923138
+"head","olfactory receptor neuron","Female",93.1131214431905,616.263121495007
+"head","olfactory receptor neuron","Male",49.9872858573305,202.55522285958
+"head","optic-lobe-associated cortex glial cell","Female",113.142110587427,891.51535411635
+"head","optic-lobe-associated cortex glial cell","Male",27.9226987268613,425.89015027973
+"head","outer photoreceptor cell","Female",83.0959249862472,464.717727729311
+"head","outer photoreceptor cell","Male",22.3088704509603,131.443450274937
+"head","pericerebral adult fat mass","Female",191.140163588984,3814.56414388808
+"head","pericerebral adult fat mass","Male",105.917661117542,1749.36150394351
+"head","photoreceptor cell R8","Female",120.164269924578,361.593719835978
+"head","photoreceptor cell R8","Male",27.6386312002499,138.053950194736
+"head","pigment cell","Female",184.217560524534,826.873729023594
+"head","pigment cell","Male",54.6172528237046,317.664173516966
+"head","skeletal muscle of head","Female",362.393103373745,1991.11153595789
+"head","skeletal muscle of head","Male",144.976820029006,979.730015848319
+"head","subperineurial glial cell","Female",355.55469715546,1631.05274450415
+"head","subperineurial glial cell","Male",78.0206069715631,1442.49238118903
+"head","transmedullary neuron Tm1","Female",87.1456528084463,571.006517048589
+"head","transmedullary neuron Tm1","Male",28.5851851691116,160.618884843684
+"head","transmedullary neuron Tm4","Female",164.22418564833,524.939022917607
+"head","transmedullary neuron Tm4","Male",86.9968942961148,252.500595554534
+"head","unannotated","Female",88.8404157649739,595.30828631121
+"head","unannotated","Male",66.6071008056439,386.205823579872

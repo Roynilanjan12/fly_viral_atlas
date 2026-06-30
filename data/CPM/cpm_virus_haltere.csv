@@ -1,0 +1,17 @@
+"Tissue","Cell types","Sex","Nora virus","Drosophila A virus","Drosophila C virus","Newfield virus"
+"haltere","adult fat body","Female",2860.05104449301,493.958605770219,100.681538654958,0
+"haltere","adult fat body","Male",2580.42750133228,1502.68556858869,0,0.478032951767431
+"haltere","adult glial cell","Female",795.039678259659,226.545528813845,5.92669859181641,0
+"haltere","adult glial cell","Male",427.096260696874,529.075869803785,0,0
+"haltere","epithelial cell","Female",799.70566562981,259.26289899232,18.9879594868611,0
+"haltere","epithelial cell","Male",654.68918835001,478.178027611624,0,0.510092570527108
+"haltere","hemocyte","Female",951.603536833357,80.7104432670738,10.5884624971314,0
+"haltere","hemocyte","Male",507.866073282022,526.542315768152,0,0
+"haltere","mechanosensory neuron of haltere","Female",1075.52565653449,569.820740020959,45.0808193596194,0
+"haltere","mechanosensory neuron of haltere","Male",428.093906333337,339.068798854623,0,1.17411843875002
+"haltere","muscle cell","Female",1141.04568026917,142.778150376016,38.9998595069679,0
+"haltere","muscle cell","Male",1143.54997252761,620.132412897147,0,0
+"haltere","neuron of haltere","Female",1027.28800110413,127.227472406682,120.033154221821,0
+"haltere","neuron of haltere","Male",254.969463033252,484.010177664138,0,0
+"haltere","unannotated","Female",1152.66120601351,340.262947314901,41.5551770893442,0
+"haltere","unannotated","Male",702.328883709874,620.225541053348,0,0

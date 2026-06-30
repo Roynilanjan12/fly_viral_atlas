@@ -1,0 +1,35 @@
+"Tissue","Cell types","Sex","Nora virus","Drosophila A virus","Drosophila C virus"
+"malpighiantubule","adult Malpighian tubule bar-shaped cell of initial segment","Female",0,299.956156736837,0
+"malpighiantubule","adult Malpighian tubule bar-shaped cell of initial segment","Male",0,175.816587556372,0
+"malpighiantubule","adult Malpighian tubule principal cell","Female",0,643.592563742446,0
+"malpighiantubule","adult Malpighian tubule principal cell","Male",0,165.610624926919,0
+"malpighiantubule","adult Malpighian tubule principal cell of initial segment","Female",0,121.387543231462,0
+"malpighiantubule","adult Malpighian tubule principal cell of initial segment","Male",0,68.1392921756316,0
+"malpighiantubule","adult Malpighian tubule principal cell of lower segment","Female",0,528.541571666664,0.114700273846903
+"malpighiantubule","adult Malpighian tubule principal cell of lower segment","Male",1.22605103579759,236.42298059628,0
+"malpighiantubule","adult Malpighian tubule principal cell of lower ureter","Female",0,760.992158642943,0
+"malpighiantubule","adult Malpighian tubule principal cell of lower ureter","Male",0,472.452131657354,0
+"malpighiantubule","adult Malpighian tubule stellate cell of main segment","Female",0,242.432991125995,0
+"malpighiantubule","adult Malpighian tubule stellate cell of main segment","Male",0,56.4924976888672,0
+"malpighiantubule","adult fat body","Female",0,289.633176069087,0
+"malpighiantubule","adult fat body","Male",0,301.425021963577,0
+"malpighiantubule","adult hindgut","Female",0,1432.37941745927,0
+"malpighiantubule","adult hindgut","Male",0,383.681101780736,0
+"malpighiantubule","adult hindgut*","Female",0,581.721807773655,0
+"malpighiantubule","adult hindgut*","Male",27.1370420624152,388.651203873137,0
+"malpighiantubule","adult midgut*","Female",325.385148139006,19928.1413781029,0
+"malpighiantubule","adult midgut*","Male",57.1996042987084,1498.44755860456,0
+"malpighiantubule","adult oenocyte","Female",0,519.238747212934,0
+"malpighiantubule","adult oenocyte","Male",2.78921355334649,392.371157738428,0
+"malpighiantubule","adult renal stem cell","Female",3.64534267720449,830.590604563149,0
+"malpighiantubule","adult renal stem cell","Male",0,390.720260140446,0
+"malpighiantubule","adult salivary gland","Female",0,1016.31534742664,0
+"malpighiantubule","adult salivary gland","Male",0,161.128794689065,0
+"malpighiantubule","adult tracheal cell","Female",0,1065.199422811,0
+"malpighiantubule","adult tracheal cell","Male",8.82324395387205,946.009418099367,0
+"malpighiantubule","posterior midgut*","Female",0,452.710948144076,0
+"malpighiantubule","posterior midgut*","Male",1.91344713241244,421.744258888332,0
+"malpighiantubule","principal cell*","Female",64.7395769672935,2222.2187056805,0.473515788436931
+"malpighiantubule","principal cell*","Male",4.10835039128042,442.881739033607,0
+"malpighiantubule","visceral muscle","Female",19.4146080278541,1144.1663868503,0
+"malpighiantubule","visceral muscle","Male",0.550961981296325,425.22827592299,0

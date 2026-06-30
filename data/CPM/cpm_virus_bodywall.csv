@@ -1,0 +1,35 @@
+"Tissue","Cell types","Sex","Nora virus","Drosophila A virus"
+"bodywall","adult fat body","Female",2151.50418413676,0.360882345336838
+"bodywall","adult fat body","Male",108.740128219734,62.7063556212415
+"bodywall","adult glial cell","Female",2714.39521879734,0
+"bodywall","adult glial cell","Male",258.133999969738,266.291916826517
+"bodywall","adult oenocyte","Female",1911.50691633989,26.031215713837
+"bodywall","adult oenocyte","Male",99.2288720128567,338.516327265541
+"bodywall","adult peripheral nervous system","Female",1820.61183848986,0
+"bodywall","adult peripheral nervous system","Male",277.935185441691,706.227415003046
+"bodywall","adult salivary gland","Female",3233.17433756786,0
+"bodywall","adult salivary gland","Male",58.651595199197,75.9243613818253
+"bodywall","adult tracheal cell","Female",2980.92633942473,0
+"bodywall","adult tracheal cell","Male",220.472870120702,227.022353665899
+"bodywall","adult ventral nervous system","Female",4439.07509687802,1.20784033317068
+"bodywall","adult ventral nervous system","Male",150.353671925248,160.177814174268
+"bodywall","epidermal cell of the abdominal posterior compartment","Female",1664.18811915511,0
+"bodywall","epidermal cell of the abdominal posterior compartment","Male",189.643898557656,146.46198814919
+"bodywall","epidermal cell that specialized in antimicrobial response","Female",4132.65768326373,1.01526965562054
+"bodywall","epidermal cell that specialized in antimicrobial response","Male",507.395795283143,758.982849687804
+"bodywall","epithelial cell","Female",2500.440398177,0.244401890256273
+"bodywall","epithelial cell","Male",281.153581063902,353.778466030056
+"bodywall","hemocyte","Female",928.511986856439,0
+"bodywall","hemocyte","Male",226.261132978897,207.322043794646
+"bodywall","indirect flight muscle","Female",2180.92369824684,0
+"bodywall","indirect flight muscle","Male",225.025441490226,222.031819534991
+"bodywall","midgut","Female",6075.0856322136,2.0812323307397
+"bodywall","midgut","Male",1446.65477853241,898.241882215535
+"bodywall","muscle cell","Female",1925.83528685412,0.611474724361236
+"bodywall","muscle cell","Male",167.810979153436,222.188007591073
+"bodywall","ovary cell","Female",862.781903060118,0
+"bodywall","ovary cell","Male",14.4852212700335,254.731049742221
+"bodywall","tendon cell","Female",3637.82898391978,0
+"bodywall","tendon cell","Male",431.742754228346,612.379682287323
+"bodywall","testis","Female",3694.60276741138,0
+"bodywall","testis","Male",465.660915774872,344.034221040689

@@ -1,0 +1,29 @@
+"Tissue","Cell types","Sex","Nora virus","Drosophila A virus","Drosophila C virus","Newfield virus"
+"antenna","Johnston organ neuron","Female",150.471407822482,193.471831903984,0,0.162943330102168
+"antenna","Johnston organ neuron","Male",56.2622548063759,171.9138896872,0.0801853886184846,0.141633803055418
+"antenna","adult antenna glial cell","Female",215.678353469477,460.5442067709,0,0
+"antenna","adult antenna glial cell","Male",129.410594989396,419.857140465589,1.00381243174814,0.97478566392686
+"antenna","adult olfactory receptor neuron Gr21a/63a","Female",92.3311034938034,200.112693539124,0,0
+"antenna","adult olfactory receptor neuron Gr21a/63a","Male",71.8338016359067,232.953881793251,0,0
+"antenna","adult olfactory receptor neuron Ir75d","Female",279.288316907471,271.81442572574,0,0
+"antenna","adult olfactory receptor neuron Ir75d","Male",72.0464969008568,248.039291644911,0,0
+"antenna","adult olfactory receptor neuron Or22a_Or42b_Or59b","Female",75.0721890786903,187.836252398239,0,0
+"antenna","adult olfactory receptor neuron Or22a_Or42b_Or59b","Male",45.3862312728423,222.633225216486,0,0
+"antenna","adult olfactory receptor neuron Or65","Female",99.4726649653945,199.56935782527,0,0
+"antenna","adult olfactory receptor neuron Or65","Male",110.455121089077,259.815347802911,0,0
+"antenna","adult olfactory receptor neuron Or67a and likely other unknown O","Female",117.876239299177,252.171067498761,0,0
+"antenna","adult olfactory receptor neuron Or67a and likely other unknown O","Male",60.1338930816246,266.811850939451,1.02655024061608,0.986189312663729
+"antenna","adult olfactory receptor neuron Or67d","Female",166.001688158298,173.221799151634,0,0
+"antenna","adult olfactory receptor neuron Or67d","Male",55.4909595541657,134.19139513321,0,0
+"antenna","adult olfactory receptor neuron Or88a","Female",107.283412875693,287.761719816237,0,0
+"antenna","adult olfactory receptor neuron Or88a","Male",62.1517006146309,347.30097326936,1.10127307167085,0
+"antenna","epithelial cell","Female",257.350332930055,473.952669867643,0,0.499380133353708
+"antenna","epithelial cell","Male",99.3366989941922,369.301786920361,0.694063901097531,0.97323086802932
+"antenna","muscle cell","Female",239.980949352048,493.085851669947,0,0
+"antenna","muscle cell","Male",343.870824647953,263.31287342132,0,0
+"antenna","olfactory receptor neuron_coeloconics","Female",152.102470370438,272.120168035334,0,0
+"antenna","olfactory receptor neuron_coeloconics","Male",79.232749075956,244.155142041056,0,2.03006938777169
+"antenna","sacculus/arista neuron","Female",131.758545867559,159.251709502873,0,0
+"antenna","sacculus/arista neuron","Male",102.39030461305,302.46890335219,1.42175108550696,0
+"antenna","unannotated","Female",940.938757442654,1092.32530515386,0,5.80513009913943
+"antenna","unannotated","Male",442.311156566674,794.714031832107,4.20094933598671,8.74019651127372
