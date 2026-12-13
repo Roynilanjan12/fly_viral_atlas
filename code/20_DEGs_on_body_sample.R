@@ -1,7 +1,22 @@
-# Start from the processed body object and rerun the body-level DEG model.
+# ==============================================================================
+# Whole-Body Differential Expression Model (Nora virus & Drosophila A virus)
+# Reproduces: Upstream DEG tables (data/NV_results.rds, data/DAV_results.rds)
+#             used to generate Figs. 4a-b (via code/20.1_volcano_plot_body_for_NV_DAV.R)
+#             and gene lists for Figs. S21-S22 (FlyEnrichr GO enrichment).
+#
+# Required input files & sources:
+#   1. all_samples_subfamily.RData (full 17,545-gene Harmony-integrated
+#      whole-body Seurat object, n = 127,793 nuclei)
+#      -> Regenerate upstream by running code/2_body.R on the whole-body SoloTE
+#         count matrices archived on Zenodo: https://zenodo.org/records/21018118
+#   2. data/drosophila_celltypes_markers.txt (included in this repository)
+#
+# Note: Precomputed outputs (data/NV_results.rds and data/DAV_results.rds) are
+#       already included in this repository so Figs. 4a-b can be reproduced
+#       directly via code/20.1_volcano_plot_body_for_NV_DAV.R without rerunning
+#       this script.
+# ==============================================================================
 
-# Before running, set your working directory to the folder where your data is stored
-# with setwd("..."). The file paths below use file names only, so keep the data files there.
 library(Seurat)
 
 # Load the precomputed body Seurat object with Harmony embeddings.

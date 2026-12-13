@@ -1,0 +1,16 @@
+Tissue	Has_Detection_100RPM	Bulk_Total_BioProjects_Examined	scRNA_Total_BioProjects_Examined	Total_BioProjects_Examined	Bulk_Total_Runs_Examined	scRNA_Total_Runs_Examined	Total_Runs_Examined
+Accessory gland	No	3	0	3	5	0	5
+Brain / CNS	Yes	14	7	21	96	47	143
+Carcass (body wall)	Yes	5	0	5	53	0	53
+Digestive tract / Gut	Yes	11	4	15	166	90	256
+Eye	No	3	5	8	94	26	120
+Fat body	Yes	7	0	7	67	0	67
+Head	Yes	32	0	32	4643	0	4643
+Heart / Dorsal vessel	No	1	0	1	8	0	8
+Hemocytes	No	0	1	1	0	3	3
+Imaginal discs (other)	Yes	6	0	6	28	0	28
+Malpighian tubule	Yes	2	1	3	14	2	16
+Ovary / Oocyte	Yes	63	1	64	434	1	435
+Salivary gland	No	4	0	4	12	0	12
+Testis	Yes	9	0	9	42	0	42
+Wing imaginal disc	Yes	2	2	4	6	42	48

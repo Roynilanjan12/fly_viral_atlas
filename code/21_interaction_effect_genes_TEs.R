@@ -5,9 +5,9 @@
 library(tidyverse)
 
 # Load body-wide association results and per-virus fold-change summaries.
-assoc_results <- readRDS("assoc_results_body.rds")
-NV_results <- readRDS("NV_results.rds")
-DAV_results <- readRDS("DAV_results.rds")
+assoc_results <- readRDS("data/assoc_results_body.rds")
+NV_results <- readRDS("data/NV_results.rds")
+DAV_results <- readRDS("data/DAV_results.rds")
 
 # These virus-level hits are used for the SoloTE heatmaps.
 sig_res_anova_NV <- dplyr::filter(NV_results, NV_padj < 0.05, abs(foldChanges)>0.3) %>%
@@ -35,7 +35,8 @@ interaction_genes_NV_DAV <- interaction_genes_NV_DAV[!grepl("-gp[1234]$", intera
 interaction_genes_NV_DAV <- interaction_genes_NV_DAV[!grepl(";", interaction_genes_NV_DAV$gene), ]
 
 # First build a host-gene table, then keep only immune genes for the immune-gene view.
-immune_set <- read.csv("List_of_immune_genes_updated.csv", header=T)
+immune_set <- read.csv("data/List_of_immune_genes_updated.csv", header=T)
+immune_set$gene <- immune_set$Symbol
 interaction_genes_NV_DAV <- merge(interaction_genes_NV_DAV, immune_set, by = "gene", all.x = TRUE)
 library(IDPmisc)
 interaction_genes_NV_DAV<-NaRV.omit(interaction_genes_NV_DAV)

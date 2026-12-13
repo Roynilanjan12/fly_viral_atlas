@@ -1,3 +1,20 @@
+# macOS
 ._*
 .DS_Store
+
+# R
 .Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated outputs and large external data (download from Zenodo)
+results/
+zenodo_data/
+solote_data/
+reference/
+~$*

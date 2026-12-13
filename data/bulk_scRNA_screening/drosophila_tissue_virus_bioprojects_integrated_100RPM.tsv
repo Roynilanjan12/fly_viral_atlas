@@ -1,0 +1,41 @@
+Virus	Tissue	Assayed_in_scRNA	Bulk_Supported_BioProjects	scRNA_Supported_BioProjects	Supported_BioProjects	Bulk_Supported_Runs	scRNA_Supported_Runs	Supported_Runs	Max_RPM	Max_Read_Count	Bulk_Total_BioProjects_Examined	scRNA_Total_BioProjects_Examined	Total_BioProjects_Examined
+American nodavirus	Head	No	1	0	1	1	0	1	366.42	1693	32	0	32
+Bloomfield virus	Carcass (body wall)	No	1	0	1	5	0	5	2470.49	92735	5	0	5
+Bloomfield virus	Digestive tract / Gut	No	2	0	2	8	0	8	13815.63	736706	11	4	15
+Bloomfield virus	Head	No	6	0	6	20	0	20	5102.91	215391	32	0	32
+Bloomfield virus	Imaginal discs (other)	No	2	0	2	4	0	4	625.58	29439	6	0	6
+Bloomfield virus	Ovary / Oocyte	No	1	0	1	1	0	1	130.63	10735	63	1	64
+Brandeis Virus	Head	No	1	0	1	2	0	2	1451.66	10261	32	0	32
+Craigies Hill virus	Head	No	1	0	1	2	0	2	201.37	1473	32	0	32
+Dimm DXV-like virus	Head	No	1	0	1	1	0	1	291.54	1347	32	0	32
+Drosophila A virus (DAV)	Digestive tract / Gut	Yes	1	2	3	11	38	49	46737.78	1465089	11	4	15
+Drosophila A virus (DAV)	Fat body	Yes	1	0	1	3	0	3	880.86	51727	7	0	7
+Drosophila A virus (DAV)	Head	Yes	11	0	11	191	0	191	12915.58	151888	32	0	32
+Drosophila A virus (DAV)	Malpighian tubule	Yes	0	1	1	0	1	1	117.50	18687	2	1	3
+Drosophila A virus (DAV)	Ovary / Oocyte	Yes	13	0	13	23	0	23	2021.68	166145	63	1	64
+Drosophila A virus (DAV)	Wing imaginal disc	Yes	1	0	1	2	0	2	184.09	2931	2	2	4
+Drosophila C virus (DCV)	Brain / CNS	No	1	0	1	5	0	5	733.51	35513	14	7	21
+Drosophila C virus (DCV)	Fat body	No	2	0	2	7	0	7	58940.18	1188981	7	0	7
+Drosophila C virus (DCV)	Head	No	5	0	5	524	0	524	111787.88	498234	32	0	32
+Drosophila C virus (DCV)	Malpighian tubule	No	1	0	1	4	0	4	680.98	17312	2	1	3
+Drosophila C virus (DCV)	Ovary / Oocyte	No	2	0	2	3	0	3	888.03	66007	63	1	64
+Drosophila melanogaster sigma virus (DMelSV)	Head	No	1	0	1	4	0	4	191.56	619	32	0	32
+Flavi-like virus	Head	No	1	0	1	28	0	28	1911.14	89	32	0	32
+La Jolla Virus	Head	No	3	0	3	17	0	17	17325.04	230422	32	0	32
+La Jolla Virus	Ovary / Oocyte	No	1	0	1	1	0	1	690.69	5155	63	1	64
+MottsMill Virus	Head	No	1	0	1	44	0	44	622.59	1061	32	0	32
+Newfield Virus	Digestive tract / Gut	No	3	0	3	21	0	21	21507.61	549496	11	4	15
+Newfield Virus	Fat body	No	1	0	1	2	0	2	1398.15	76264	7	0	7
+Newfield Virus	Head	No	1	0	1	1	0	1	156.92	851	32	0	32
+Newfield Virus	Ovary / Oocyte	No	6	0	6	10	0	10	3965.57	294759	63	1	64
+Nora	Carcass (body wall)	Yes	1	0	1	1	0	1	3249.23	50309	5	0	5
+Nora	Digestive tract / Gut	Yes	2	2	4	7	5	12	3935.85	171975	11	4	15
+Nora	Fat body	Yes	1	0	1	1	0	1	153.23	7385	7	0	7
+Nora	Head	Yes	11	0	11	166	0	166	3627.19	12675	32	0	32
+Nora	Malpighian tubule	Yes	1	0	1	6	0	6	2363.09	104351	2	1	3
+Nora	Ovary / Oocyte	Yes	4	0	4	5	0	5	379.14	9117	63	1	64
+Nora	Testis	Yes	1	0	1	1	0	1	913.21	2199	9	0	9
+Partitiviridae-like virus	Head	No	1	0	1	2	0	2	104.07	60	32	0	32
+Thika Virus	Digestive tract / Gut	No	2	0	2	7	0	7	1956.59	85821	11	4	15
+Thika Virus	Head	No	1	0	1	1	0	1	362.31	1965	32	0	32
+Thika Virus	Testis	No	1	0	1	1	0	1	174.99	716	9	0	9

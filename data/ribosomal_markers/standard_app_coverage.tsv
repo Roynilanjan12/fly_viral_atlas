@@ -1,0 +1,17 @@
+tissue	n_total	n_unknown	n_named	n_other	unknown_labels
+Antenna	41333	10806	30527	0	Non-Neuronal/Non-Glial Supporting Cells (Ribo⁺/Shaven⁺)
+Body	127793	781	127012	0	unannotated (Ribosome enriched)
+Bodywall	39788	0	39788	0	""
+Fatbody	104163	54229	49934	0	unannotated (Ribosomal enriched)
+Gut	10995	0	10470	525	""
+Haltere	9864	677	9187	0	unannotated (Ribosome enriched)
+Head	71191	6809	64382	0	unannotated (central brain neurons, Ribosome enriched)
+Heart	30443	0	30443	0	""
+Leg	19821	2510	17311	0	unannotated (Ribosome enriched)
+Malpighiantubule	65443	0	65443	0	""
+Oenocyte	53324	29073	24251	0	unannotated (Ribosomal enriched)
+Ovary	59591	44983	14608	0	likely main body follicle cells (Ribosome enriched)
+Proboscis	41415	0	41415	0	""
+Testis	68857	0	68857	0	""
+Trachea	65901	0	65901	0	""
+Wing	20466	13286	7180	0	unannotated (likely epithelial, Ribosome enriched)

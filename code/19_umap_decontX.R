@@ -1,19 +1,34 @@
+# ==============================================================================
+# DecontX Ambient-RNA-Corrected Viral Tropism UMAPs
+# Reproduces: Figs. S11-S14 (DecontX-corrected whole body, haltere, fat body,
+#             and oenocyte viral tropism UMAPs).
+#
+# Required input files (included directly in this repository):
+#   - data/decontx_umap_rds/body_decontx.rds
+#   - data/decontx_umap_rds/haltere_decontx.rds
+#   - data/decontx_umap_rds/fatbody_decontx.rds
+#   - data/decontx_umap_rds/oenocyte_decontx.rds
+#   - Upstream SoloTE count matrices used to generate these objects (by
+#     uncommenting decontX(sce) in code/2_body.R, 4_fatbody.R, 6_haltere.R,
+#     11_oenocytes.R) are archived on Zenodo: https://zenodo.org/records/21018118
+#
+# Usage: Run from the repository root (fly_viral_atlas/). Swap `rds_path` below
+#        for any of the four focus tissues in data/decontx_umap_rds/.
+# ==============================================================================
 
+suppressPackageStartupMessages({
+  library(Seurat)
+  library(ggplot2)
+  library(dplyr)
+  library(ggrepel)
+})
 
-# Load plotting and Seurat packages for making the testis presentation figures.
-# Before running, set your working directory to the folder where your data is stored
-# with setwd("..."). The file paths below use file names only, so keep the data files there.
-library(shiny)
-library(Seurat)
-library(ggplot2)
-library(dplyr)
-library(readr)
-library(RColorBrewer)
-library(ggrepel)
+rds_path <- "data/decontx_umap_rds/body_decontx.rds"  # or haltere_decontx.rds, fatbody_decontx.rds, oenocyte_decontx.rds
+out_dir  <- "results/umaps_decontx"
+dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
-# Load the compact testis object and its marker table.
-small_obj <- readRDS("body.rds")       # Seurat object (subset of Fly Cell Atlas)
-markers   <- read.csv("markers.csv")      # marker-gene table: columns “gene”, “cluster”
+# Load the compact DecontX tissue Seurat object.
+small_obj <- readRDS(rds_path)
 
 md <- small_obj@meta.data
 
@@ -104,4 +119,4 @@ p <- DimPlot(
     inherit.aes = FALSE
   )
 
-ggsave("umap_plot_trachea.png", plot = p, width = 12, height = 5, dpi = 300)
+ggsave(file.path(out_dir, "umap_decontx_body.png"), plot = p, width = 12, height = 5, dpi = 300)
